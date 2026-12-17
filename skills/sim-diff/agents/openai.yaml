@@ -1,0 +1,7 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Sim-Diff Literature"
+  short_description: "Search and compare literature by objective and technique."
+  default_prompt: "Use $sim-diff for literature search, related-work discovery, or paper comparison."
+policy:
+  allow_implicit_invocation: true

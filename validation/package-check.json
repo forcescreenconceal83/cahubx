@@ -1,0 +1,31 @@
+{
+  "skill_files_checked": 4,
+  "cases_checked": 8,
+  "skills": [
+    {
+      "variant": "balanced",
+      "skill_bytes": 9787,
+      "instruction_words": 1317,
+      "sha256": "53fba44391d4303047d3fab37d0e01015e20695b23e828c3b812dd651d51822e"
+    },
+    {
+      "variant": "lite",
+      "skill_bytes": 10326,
+      "instruction_words": 1391,
+      "sha256": "d0f597299050fef60bb9642883357719f3a6ea5f135582afe90829cc20dc9666"
+    },
+    {
+      "variant": "geometry",
+      "skill_bytes": 10406,
+      "instruction_words": 1393,
+      "sha256": "a3f4273845c187d19dec11b7a782bc7b81be41c279ba8516914ea007073272ad"
+    },
+    {
+      "variant": "evidence",
+      "skill_bytes": 10393,
+      "instruction_words": 1398,
+      "sha256": "2c3778c06caf4faa2585095fea6cec953b354b7ca6a3fdcd2cce32ad34f4698c"
+    }
+  ],
+  "meaning": "Packaging only; word counts are not tokens or effectiveness scores."
+}

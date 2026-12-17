@@ -1,0 +1,8 @@
+{
+  "checked": [
+    "scripts/simdiff_lab.py",
+    "tests/test_lab.py"
+  ],
+  "python38_grammar": "pass",
+  "python38_runtime": "not tested"
+}

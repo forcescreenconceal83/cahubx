@@ -1,0 +1,15 @@
+{
+  "run_id": "",
+  "reviewer": "",
+  "reviewer_kind": "human-or-model-specify",
+  "blind_to_variant": false,
+  "grades_0_to_2": {
+    "meaningful_sim": null,
+    "consequential_diff": null,
+    "transfer_usefulness": null,
+    "source_fidelity": null
+  },
+  "critical_errors": [],
+  "source_checks": [],
+  "notes": "A deterministic schema pass does not populate these grades."
+}

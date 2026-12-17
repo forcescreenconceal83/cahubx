@@ -1,0 +1,10 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+runs/
+private/
+private-example/
+agent-log.md
+agent-sessions.json
+__pycache__/
+*.pyc
+.env
+.venv/

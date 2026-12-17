@@ -1,0 +1,142 @@
+{
+  "schema_version": "0.3",
+  "anchor_id": "A1",
+  "ranked_ids": [
+    "P01",
+    "P02"
+  ],
+  "comparisons": [
+    {
+      "paper_id": "P01",
+      "objective_score": 1,
+      "technique_score": 3,
+      "objective_basis": "Compare the explicit preservation target and optimization goal.",
+      "objective_refs": [
+        "A1:L2-L4",
+        "P01:L2-L4"
+      ],
+      "technique_basis": "Compare the operative transformation, not the domain label.",
+      "technique_refs": [
+        "A1:L2-L4",
+        "P01:L2-L4"
+      ],
+      "evidence_level": "methods",
+      "disposition": "keep",
+      "sim": [
+        {
+          "text": "Both rewrite Pauli generators with input stabilizers using a dependency DAG and binary constraints.",
+          "refs": [
+            "A1:L2-L4",
+            "P01:L2-L4"
+          ]
+        }
+      ],
+      "diff": [
+        {
+          "text": "The paper targets merging while preserving a prepared state; the anchor targets restricted-measurement irrelevance for a promised input subspace.",
+          "refs": [
+            "A1:L2-L4",
+            "P01:L2-L4"
+          ]
+        }
+      ],
+      "transfer": {
+        "status": "adaptation-required",
+        "idea": "Reuse feasibility encodings only after checking the promise and elimination condition.",
+        "preconditions": [
+          "Check input-promise compatibility and the required output guarantee."
+        ],
+        "next_check": "Construct a two-rotation instance and test whether the merge constraints imply the anchor irrelevance constraints.",
+        "refs": [
+          "A1:L2-L4",
+          "P01:L2-L4"
+        ]
+      },
+      "uncertainties": [
+        "Synthetic excerpt only; no external paper or empirical performance inspected."
+      ]
+    },
+    {
+      "paper_id": "P02",
+      "objective_score": 3,
+      "technique_score": 1,
+      "objective_basis": "Compare the explicit preservation target and optimization goal.",
+      "objective_refs": [
+        "A1:L2-L4",
+        "P02:L2-L4"
+      ],
+      "technique_basis": "Compare the operative transformation, not the domain label.",
+      "technique_refs": [
+        "A1:L2-L4",
+        "P02:L2-L4"
+      ],
+      "evidence_level": "methods",
+      "disposition": "keep",
+      "sim": [
+        {
+          "text": "Both seek deletion that preserves statistics of selected measurements for admissible inputs.",
+          "refs": [
+            "A1:L2-L4",
+            "P02:L2-L4"
+          ]
+        }
+      ],
+      "diff": [
+        {
+          "text": "The paper uses an exhaustive semantic oracle and backward slicing, not stabilizer-relative generator rewriting.",
+          "refs": [
+            "A1:L2-L4",
+            "P02:L2-L4"
+          ]
+        }
+      ],
+      "transfer": {
+        "status": "adaptation-required",
+        "idea": "Use the oracle as a small-instance baseline for checking a symbolic deletion proposal.",
+        "preconditions": [
+          "Check input-promise compatibility and the required output guarantee."
+        ],
+        "next_check": "Compare one tiny instance where the anchor solver certifies deletion against exhaustive semantic evaluation.",
+        "refs": [
+          "A1:L2-L4",
+          "P02:L2-L4"
+        ]
+      },
+      "uncertainties": [
+        "Synthetic excerpt only; no external paper or empirical performance inspected."
+      ]
+    },
+    {
+      "paper_id": "P03",
+      "objective_score": 0,
+      "technique_score": 0,
+      "objective_basis": "Compare the explicit preservation target and optimization goal.",
+      "objective_refs": [
+        "A1:L2-L4",
+        "P03:L2-L4"
+      ],
+      "technique_basis": "Compare the operative transformation, not the domain label.",
+      "technique_refs": [
+        "A1:L2-L4",
+        "P03:L2-L4"
+      ],
+      "evidence_level": "methods",
+      "disposition": "exclude",
+      "sim": [],
+      "diff": [],
+      "transfer": {
+        "status": "unknown",
+        "idea": "No relevant algorithmic transfer is established.",
+        "preconditions": [],
+        "next_check": "No follow-up required.",
+        "refs": [
+          "A1:L2-L4",
+          "P03:L2-L4"
+        ]
+      },
+      "uncertainties": [
+        "Synthetic excerpt only; no external paper or empirical performance inspected."
+      ]
+    }
+  ]
+}

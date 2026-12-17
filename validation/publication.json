@@ -1,0 +1,15 @@
+{
+  "schema_version": "sim-diff.publication.v1",
+  "timestamp": "2109261259",
+  "repository": "https://github.com/pafloxy/sim-diff",
+  "branch": "main",
+  "verified_commit": "ae8e37f58aba9ebeda3be82a57fdc8ebdf18716d",
+  "verification": {
+    "command": "git ls-remote --heads origin main",
+    "result": "matched the local commit before this receipt was committed"
+  },
+  "limitations": [
+    "This receipt records branch publication, not a GitHub Release or version tag.",
+    "No live-model, live-retrieval, or independent scientific evaluation is implied."
+  ]
+}

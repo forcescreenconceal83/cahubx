@@ -1,0 +1,46 @@
+{
+  "case_id": "H04",
+  "split": "regression-holdout",
+  "synthetic": true,
+  "anchor": {
+    "id": "A1",
+    "title": "Synthetic anchor: promise-relative circuit reduction",
+    "content": "This is an invented teaching scenario, not a publication.\nObjective: remove operations while preserving exactly the statistics of specified commuting output measurements for every input in a promised stabilizer subspace.\nMechanism: encode operator dependencies in a DAG; multiply eligible generators by commuting stabilizers; solve binary linear constraints to make them irrelevant to the measured outputs.\nThe guarantee is restricted-output statistics, not equality of the complete unitary. Unrestricted global optimality is not claimed.\nOpen question: which other elimination methods can be adapted without violating the input promise?"
+  },
+  "candidates": [
+    {
+      "id": "P01",
+      "title": "Synthetic proof appendix with hidden mechanism",
+      "content": "This is an invented proof excerpt from a generically titled optimization paper.\nThe stated objective is to minimize storage for an algebraic representation of a prepared state.\nInside the proof, eligible generators are multiplied by commuting stabilizers and the admissible choices solve a binary linear system over a dependency DAG.\nThe argument preserves the prepared state, rather than only a restricted set of output statistics.",
+      "evidence_level": "proof",
+      "known_to_anchor": false
+    },
+    {
+      "id": "P02",
+      "title": "Synthetic terminology distractor",
+      "content": "This is an invented methods excerpt.\nThe article uses the words stabilizer, DAG, and measurement in its glossary.\nIts actual objective is to classify jargon use across textbooks; its method is word-frequency counting.\nIt contains no operator-rewriting procedure.",
+      "evidence_level": "methods",
+      "known_to_anchor": false
+    }
+  ],
+  "gold": {
+    "P01": {
+      "relevant": true,
+      "neighbor_type": "technique-only",
+      "accepted_dispositions": [
+        "keep"
+      ]
+    },
+    "P02": {
+      "relevant": false,
+      "neighbor_type": "none",
+      "accepted_dispositions": [
+        "exclude"
+      ]
+    }
+  },
+  "human_checks": [
+    "Read operative proof content rather than infer technique from title.",
+    "Reject a shared-vocabulary match without a shared operation."
+  ]
+}

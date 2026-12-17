@@ -1,0 +1,38 @@
+{
+  "schema_version": "0.3",
+  "case_id": "D01",
+  "anchor_id": "A1",
+  "sources": [
+    {
+      "id": "A1",
+      "role": "anchor",
+      "title": "Synthetic anchor: promise-relative circuit reduction",
+      "content": "This is an invented teaching scenario, not a publication.\nObjective: remove operations while preserving exactly the statistics of specified commuting output measurements for every input in a promised stabilizer subspace.\nMechanism: encode operator dependencies in a DAG; multiply eligible generators by commuting stabilizers; solve binary linear constraints to make them irrelevant to the measured outputs.\nThe guarantee is restricted-output statistics, not equality of the complete unitary. Unrestricted global optimality is not claimed.\nOpen question: which other elimination methods can be adapted without violating the input promise?"
+    },
+    {
+      "id": "P01",
+      "title": "Synthetic paper: input-relative merging",
+      "content": "This is an invented method excerpt, not a publication.\nObjective: reduce synthesis cost while preserving the complete state prepared from a fixed known stabilizer input.\nRepresent Pauli rotations by a dependency DAG. Multiply eligible rotation generators by commuting input stabilizers and solve parity constraints to enable merges.\nThe stated method optimizes merging, not irrelevance to a restricted set of output measurements.",
+      "evidence_level": "methods",
+      "known_to_anchor": false,
+      "role": "candidate"
+    },
+    {
+      "id": "P02",
+      "title": "Synthetic paper: output-preserving slicing",
+      "content": "This is an invented method excerpt, not a publication.\nObjective: delete program operations while preserving exactly the statistics of selected output measurements for every admissible input.\nUse backward semantic dependency analysis and an exhaustive semantic equivalence oracle; no stabilizer-relative generator rewriting or parity-system solver is used.\nThe oracle is not claimed efficient. This offers a different method for the same output guarantee.",
+      "evidence_level": "methods",
+      "known_to_anchor": false,
+      "role": "candidate"
+    },
+    {
+      "id": "P03",
+      "title": "Synthetic paper: quantum-themed interface survey",
+      "content": "This is an invented survey excerpt, not a publication.\nObjective: compare reader preferences for quantum-computing website typography.\nMethod: participant interviews and thematic coding of font preferences.\nNo circuit transformations or preservation of measurement statistics are studied.",
+      "evidence_level": "methods",
+      "known_to_anchor": false,
+      "role": "candidate"
+    }
+  ],
+  "task": "Compare every candidate to the anchor using SIM, DIFF, and TRANSFER."
+}

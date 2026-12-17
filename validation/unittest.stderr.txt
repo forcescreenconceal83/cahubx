@@ -1,0 +1,44 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+test_01_objective_only_admitted (test_lab.LabTests.test_01_objective_only_admitted) ... ok
+test_02_technique_only_admitted (test_lab.LabTests.test_02_technique_only_admitted) ... ok
+test_03_joint_admitted (test_lab.LabTests.test_03_joint_admitted) ... ok
+test_04_unknown_not_zero (test_lab.LabTests.test_04_unknown_not_zero) ... ok
+test_05_weak_scores_not_admitted (test_lab.LabTests.test_05_weak_scores_not_admitted) ... ok
+test_06_demo_valid (test_lab.LabTests.test_06_demo_valid) ... ok
+test_07_boolean_score_rejected (test_lab.LabTests.test_07_boolean_score_rejected) ... ok
+test_08_out_of_range_rejected (test_lab.LabTests.test_08_out_of_range_rejected) ... ok
+test_09_missing_candidate_rejected (test_lab.LabTests.test_09_missing_candidate_rejected) ... ok
+test_10_duplicate_rank_rejected (test_lab.LabTests.test_10_duplicate_rank_rejected) ... ok
+test_11_unknown_citation_rejected (test_lab.LabTests.test_11_unknown_citation_rejected) ... ok
+test_12_bad_line_range_rejected (test_lab.LabTests.test_12_bad_line_range_rejected) ... ok
+test_13_one_sided_claim_rejected (test_lab.LabTests.test_13_one_sided_claim_rejected) ... ok
+test_14_unknown_cannot_be_excluded (test_lab.LabTests.test_14_unknown_cannot_be_excluded) ... ok
+test_15_low_low_cannot_be_kept (test_lab.LabTests.test_15_low_low_cannot_be_kept) ... ok
+test_16_abstract_not_confirmed_technique (test_lab.LabTests.test_16_abstract_not_confirmed_technique) ... ok
+test_17_evidence_upgrade_rejected (test_lab.LabTests.test_17_evidence_upgrade_rejected) ... ok
+test_18_direct_transfer_needs_preconditions (test_lab.LabTests.test_18_direct_transfer_needs_preconditions) ... ok
+test_19_selected_requires_sim (test_lab.LabTests.test_19_selected_requires_sim) ... ok
+test_20_selected_requires_next_check (test_lab.LabTests.test_20_selected_requires_next_check) ... ok
+test_21_gold_not_copied (test_lab.LabTests.test_21_gold_not_copied) ... ok
+test_22_safe_ids (test_lab.LabTests.test_22_safe_ids) ... ok
+test_23_prepare_no_model_and_no_gold (test_lab.LabTests.test_23_prepare_no_model_and_no_gold) ... ok
+test_24_frozen_hash_detects_change (test_lab.LabTests.test_24_frozen_hash_detects_change) ... ok
+test_25_prepare_refuses_overwrite (test_lab.LabTests.test_25_prepare_refuses_overwrite) ... ok
+test_26_snapshot_correct_and_source_unchanged (test_lab.LabTests.test_26_snapshot_correct_and_source_unchanged) ... ok
+test_27_snapshot_traversal_rejected (test_lab.LabTests.test_27_snapshot_traversal_rejected) ... ok
+test_28_snapshot_absolute_rejected (test_lab.LabTests.test_28_snapshot_absolute_rejected) ... ok
+test_29_snapshot_symlink_rejected (test_lab.LabTests.test_29_snapshot_symlink_rejected) ... ok
+test_30_snapshot_size_cap (test_lab.LabTests.test_30_snapshot_size_cap) ... ok
+test_31_snapshot_inside_source_rejected (test_lab.LabTests.test_31_snapshot_inside_source_rejected) ... ok
+test_32_metric_arithmetic_only (test_lab.LabTests.test_32_metric_arithmetic_only) ... ok
+test_33_zero_denominator_is_null (test_lab.LabTests.test_33_zero_denominator_is_null) ... ok
+test_34_mismatched_gold_rejected (test_lab.LabTests.test_34_mismatched_gold_rejected) ... ok
+test_35_missing_codex_fails_explicitly (test_lab.LabTests.test_35_missing_codex_fails_explicitly) ... ok
+test_36_wrapper_with_stub_not_model (test_lab.LabTests.test_36_wrapper_with_stub_not_model) ... ok
+test_37_stub_process_failure_is_not_success (test_lab.LabTests.test_37_stub_process_failure_is_not_success) ... ok
+test_38_package_shape (test_lab.LabTests.test_38_package_shape) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 2.678s
+
+OK

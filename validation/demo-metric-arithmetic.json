@@ -1,0 +1,13 @@
+{
+  "case_id": "D01",
+  "selected": 2,
+  "judged_selected": 2,
+  "unjudged_selected": 0,
+  "true_positives": 2,
+  "precision_in_labeled_packet": 1.0,
+  "recall_in_labeled_packet": 1.0,
+  "objective_only_retention": 1.0,
+  "technique_only_retention": 1.0,
+  "disposition_agreement": 1.0,
+  "scope": "Selection metrics only, relative to this small labeled packet; not scientific verification or corpus-wide recall."
+}

@@ -1,0 +1,44 @@
+{
+  "id": "quantum-theory",
+  "status": "domain-vocabulary-not-anchor-facts",
+  "objective_facets": [
+    "observable or outcome statistics",
+    "state equivalence under an input promise",
+    "unitary equivalence",
+    "determinism",
+    "resource reduction",
+    "simulation accuracy",
+    "variational optimization"
+  ],
+  "mechanism_facets": [
+    "stabilizer-relative rewrites",
+    "Pauli evolution sequences",
+    "dependency DAGs",
+    "binary linear constraints",
+    "Heisenberg or Pauli propagation",
+    "flow or gflow",
+    "ZX-calculus",
+    "adaptive ansatz growth"
+  ],
+  "guards": [
+    "Do not equate output-statistics preservation with full-state or full-unitary equivalence.",
+    "A scoped fixed point is not unrestricted global optimality.",
+    "Exact and approximate guarantees are distinct.",
+    "Angle-agnostic statements and fixed-parameter experiments are distinct.",
+    "Negative or failed searches are not impossibility proofs.",
+    "An observed run is not a proof of completeness."
+  ],
+  "presentation": {
+    "ket_macros": [
+      "ket",
+      "bra",
+      "braket"
+    ],
+    "math_delimiters": "dollar",
+    "importance_markers": [
+      "*",
+      "**",
+      "***"
+    ]
+  }
+}

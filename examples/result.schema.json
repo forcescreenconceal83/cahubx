@@ -1,0 +1,208 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": [
+        "0.3"
+      ]
+    },
+    "anchor_id": {
+      "type": "string"
+    },
+    "ranked_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "comparisons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "paper_id": {
+            "type": "string"
+          },
+          "objective_score": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "enum": [
+              0,
+              1,
+              2,
+              3,
+              null
+            ]
+          },
+          "technique_score": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "enum": [
+              0,
+              1,
+              2,
+              3,
+              null
+            ]
+          },
+          "objective_basis": {
+            "type": "string"
+          },
+          "objective_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "technique_basis": {
+            "type": "string"
+          },
+          "technique_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence_level": {
+            "type": "string",
+            "enum": [
+              "metadata",
+              "abstract",
+              "methods",
+              "proof",
+              "implemented"
+            ]
+          },
+          "disposition": {
+            "type": "string",
+            "enum": [
+              "keep",
+              "exclude",
+              "needs-evidence",
+              "exploratory"
+            ]
+          },
+          "sim": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "text": {
+                  "type": "string"
+                },
+                "refs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "text",
+                "refs"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "diff": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "text": {
+                  "type": "string"
+                },
+                "refs": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "text",
+                "refs"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "transfer": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "direct",
+                  "adaptation-required",
+                  "analogy",
+                  "blocked",
+                  "unknown"
+                ]
+              },
+              "idea": {
+                "type": "string"
+              },
+              "preconditions": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "next_check": {
+                "type": "string"
+              },
+              "refs": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "status",
+              "idea",
+              "preconditions",
+              "next_check",
+              "refs"
+            ],
+            "additionalProperties": false
+          },
+          "uncertainties": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "paper_id",
+          "objective_score",
+          "technique_score",
+          "objective_basis",
+          "objective_refs",
+          "technique_basis",
+          "technique_refs",
+          "evidence_level",
+          "disposition",
+          "sim",
+          "diff",
+          "transfer",
+          "uncertainties"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "anchor_id",
+    "ranked_ids",
+    "comparisons"
+  ],
+  "additionalProperties": false
+}

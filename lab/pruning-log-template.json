@@ -1,0 +1,12 @@
+{
+  "change_id": "",
+  "base_skill_sha256": "",
+  "candidate_skill_sha256": "",
+  "one_change": "",
+  "observed_failure": "",
+  "development_run_ids": [],
+  "holdout_run_ids": [],
+  "reviewer": "",
+  "decision": "pending",
+  "reason": ""
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": "0.3",
+  "mode": "discover",
+  "anchor": {
+    "mode": "explicit",
+    "files": [],
+    "question": "REPLACE_WITH_ONE_RESEARCH_QUESTION",
+    "revision": "unreviewed"
+  },
+  "context": {
+    "allowlist": [],
+    "exclude": [
+      ".git",
+      ".env",
+      "credentials",
+      "private-personal-notes"
+    ],
+    "follow_wikilinks": false,
+    "require_approval_for_expansion": true
+  },
+  "profile": "quantum-theory",
+  "sources": [
+    "arxiv",
+    "publisher",
+    "institutional-repository"
+  ],
+  "secondary_leads": [
+    "citation-chaining",
+    "SciRate"
+  ],
+  "author_watchlist": [],
+  "known_work_ids": [],
+  "date_window": {
+    "from": null,
+    "to": null
+  },
+  "depth": "balanced",
+  "budgets": {
+    "search_queries": 8,
+    "screened_candidates": 20,
+    "full_text_investigations": 5,
+    "reported_neighbors": 5
+  },
+  "admission": {
+    "objective_threshold": 2,
+    "technique_threshold": 2,
+    "operator": "OR",
+    "unknown_policy": "needs-evidence"
+  },
+  "privacy": {
+    "external_search_terms": "approved-public-abstractions-only",
+    "source_uploads": "explicit-authorization",
+    "canonical_notes": "read-only"
+  },
+  "output_dir": "runs/REPLACE_WITH_RUN_ID",
+  "telemetry": {
+    "record_source_hashes": true,
+    "record_actual_queries": true,
+    "tokens_when_unavailable": null
+  }
+}

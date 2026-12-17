@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Sim-Diff vector cone: similarity selects neighbors, difference explains separation</title>
+  <desc id="desc">A central research vector defines a cone of sufficiently similar research. Nearby paper vectors lie inside the cone. The difference vector connects the tip of the user's research vector to one paper, making the differences explicit after similarity has been established.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#07182f"/>
+      <stop offset="1" stop-color="#0d2342"/>
+    </linearGradient>
+    <linearGradient id="cone" x1="0" x2="1">
+      <stop offset="0" stop-color="#60a5fa" stop-opacity="0.23"/>
+      <stop offset="1" stop-color="#7dd3fc" stop-opacity="0.08"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="20" flood-color="#000" flood-opacity="0.20"/>
+    </filter>
+    <marker id="arrow-blue" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L12,6 L0,12 z" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrow-cyan" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#93c5fd"/>
+    </marker>
+    <marker id="arrow-orange" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/>
+    </marker>
+    <marker id="arrow-red" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#f43f5e"/>
+    </marker>
+    <style>
+      .sans { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .mono { font-family: "DejaVu Sans Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" rx="32" fill="url(#bg)"/>
+
+  <!-- Header -->
+  <text x="90" y="92" class="sans" font-size="54" font-weight="760" fill="#f8fafc">sim-diff</text>
+  <text x="90" y="140" class="sans" font-size="26" font-weight="500" fill="#93c5fd">Find the neighborhood. Then explain the displacement.</text>
+  <text x="1510" y="93" text-anchor="end" class="mono" font-size="19" fill="#bfdbfe">objective × technique × structure</text>
+
+  <!-- Main panel -->
+  <rect x="65" y="190" width="1000" height="630" rx="26" fill="#ffffff" filter="url(#shadow)"/>
+  <text x="110" y="248" class="sans" font-size="30" font-weight="720" fill="#10233f">The geometric intuition</text>
+  <text x="110" y="283" class="sans" font-size="19" fill="#52647d">Anchor vector + similarity cone + explicit tip-to-tip displacement.</text>
+
+  <!-- Axes and origin -->
+  <line x1="180" y1="720" x2="925" y2="720" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow-cyan)"/>
+  <line x1="180" y1="720" x2="180" y2="338" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrow-cyan)"/>
+  <circle cx="180" cy="720" r="7" fill="#0f172a"/>
+  <text x="919" y="756" text-anchor="end" class="sans" font-size="18" fill="#64748b">objective / problem alignment</text>
+  <text transform="translate(126 650) rotate(-90)" class="sans" font-size="18" fill="#64748b">technique / mechanism alignment</text>
+
+  <!-- Cone around anchor vector -->
+  <path d="M180 720 L775 340 Q915 450 980 600 Q705 635 180 720 Z" fill="url(#cone)" stroke="#60a5fa" stroke-width="3" stroke-dasharray="10 10"/>
+  <text x="822" y="374" class="sans" font-size="20" font-weight="650" fill="#2563eb">similarity cone</text>
+  <text x="822" y="399" class="sans" font-size="15" fill="#64748b">objective or technique match</text>
+
+  <!-- Anchor vector -->
+  <line x1="180" y1="720" x2="690" y2="500" stroke="#2563eb" stroke-width="9" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+  <circle cx="690" cy="500" r="11" fill="#1d4ed8" stroke="#fff" stroke-width="4"/>
+  <text x="455" y="566" class="sans" font-size="24" font-weight="730" fill="#1d4ed8">your research</text>
+  <text x="455" y="594" class="mono" font-size="17" fill="#64748b">v₀ = objective + technique + structure + guarantees</text>
+
+  <!-- Neighbor papers -->
+  <line x1="180" y1="720" x2="800" y2="545" stroke="#93c5fd" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow-cyan)"/>
+  <circle cx="800" cy="545" r="8" fill="#60a5fa"/>
+  <text x="818" y="552" class="sans" font-size="17" fill="#35516f">paper B</text>
+
+  <line x1="180" y1="720" x2="625" y2="405" stroke="#93c5fd" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow-cyan)"/>
+  <circle cx="625" cy="405" r="8" fill="#60a5fa"/>
+  <text x="642" y="397" class="sans" font-size="17" fill="#35516f">paper C</text>
+
+  <!-- Selected neighbor and diff vector -->
+  <line x1="180" y1="720" x2="860" y2="475" stroke="#fb923c" stroke-width="7" stroke-linecap="round" marker-end="url(#arrow-orange)"/>
+  <circle cx="860" cy="475" r="10" fill="#f97316" stroke="#fff" stroke-width="3"/>
+  <text x="878" y="456" class="sans" font-size="18" font-weight="680" fill="#c2410c">paper A · selected</text>
+  <line x1="700" y1="496" x2="850" y2="478" stroke="#f43f5e" stroke-width="7" stroke-linecap="round" marker-end="url(#arrow-red)"/>
+  <text x="744" y="472" class="sans" font-size="19" font-weight="730" fill="#e11d48">DIFF · Δv</text>
+
+  <!-- angle -->
+  <path d="M275 679 A105 105 0 0 0 272 634" fill="none" stroke="#16a34a" stroke-width="4"/>
+  <text x="287" y="650" class="mono" font-size="24" font-weight="700" fill="#15803d">θ</text>
+  <text x="305" y="680" class="sans" font-size="16" fill="#4b5563">SIM = small angular / structural separation</text>
+
+  <!-- Out-of-cone papers -->
+  <line x1="180" y1="720" x2="500" y2="350" stroke="#cbd5e1" stroke-width="3" opacity="0.8" marker-end="url(#arrow-cyan)"/>
+  <circle cx="500" cy="350" r="7" fill="#94a3b8"/>
+  <line x1="180" y1="720" x2="900" y2="680" stroke="#cbd5e1" stroke-width="3" opacity="0.8" marker-end="url(#arrow-cyan)"/>
+  <circle cx="900" cy="680" r="7" fill="#94a3b8"/>
+  <text x="505" y="326" class="sans" font-size="15" fill="#94a3b8">interesting, but outside current neighborhood</text>
+
+  <!-- Right explanatory panel -->
+  <rect x="1100" y="190" width="435" height="630" rx="26" fill="#0f2b4f" stroke="#244a72" stroke-width="2"/>
+  <text x="1145" y="250" class="sans" font-size="28" font-weight="720" fill="#f8fafc">SIM → DIFF → TRANSFER</text>
+
+  <circle cx="1162" cy="316" r="22" fill="#2563eb"/>
+  <text x="1162" y="324" text-anchor="middle" class="sans" font-size="19" font-weight="750" fill="#fff">1</text>
+  <text x="1200" y="312" class="sans" font-size="21" font-weight="700" fill="#dbeafe">SIM</text>
+  <text x="1200" y="340" class="sans" font-size="16" fill="#b9cee5">Establish the common objective, technique,</text>
+  <text x="1200" y="363" class="sans" font-size="16" fill="#b9cee5">mechanism, guarantee, or structural map.</text>
+
+  <circle cx="1162" cy="430" r="22" fill="#e11d48"/>
+  <text x="1162" y="438" text-anchor="middle" class="sans" font-size="19" font-weight="750" fill="#fff">2</text>
+  <text x="1200" y="426" class="sans" font-size="21" font-weight="700" fill="#ffe4e6">DIFF</text>
+  <text x="1200" y="454" class="sans" font-size="16" fill="#b9cee5">Explain the displacement: assumptions, scope,</text>
+  <text x="1200" y="477" class="sans" font-size="16" fill="#b9cee5">representation, mechanism, guarantees, limits.</text>
+
+  <circle cx="1162" cy="544" r="22" fill="#16a34a"/>
+  <text x="1162" y="552" text-anchor="middle" class="sans" font-size="19" font-weight="750" fill="#fff">3</text>
+  <text x="1200" y="540" class="sans" font-size="21" font-weight="700" fill="#dcfce7">TRANSFER</text>
+  <text x="1200" y="568" class="sans" font-size="16" fill="#b9cee5">Ask what actually carries over: lemma, algorithm,</text>
+  <text x="1200" y="591" class="sans" font-size="16" fill="#b9cee5">construction, counterexample, or experiment.</text>
+
+  <line x1="1145" y1="636" x2="1490" y2="636" stroke="#315879" stroke-width="2"/>
+  <text x="1145" y="682" class="sans" font-size="18" font-weight="700" fill="#bfdbfe">Important:</text>
+  <text x="1145" y="710" class="sans" font-size="16" fill="#b9cee5">The picture is a reasoning metaphor, not a claim</text>
+  <text x="1145" y="733" class="sans" font-size="16" fill="#b9cee5">that similarity is literally one embedding cosine.</text>
+  <text x="1145" y="768" class="sans" font-size="16" fill="#b9cee5">Keep objective and technique similarity inspectable</text>
+  <text x="1145" y="791" class="sans" font-size="16" fill="#b9cee5">instead of collapsing them too early.</text>
+
+  <text x="80" y="865" class="mono" font-size="16" fill="#7ea6cf">sim-diff • research-neighborhood skill • visual v0.4</text>
+  <text x="1520" y="865" text-anchor="end" class="sans" font-size="16" fill="#7ea6cf">find nearby work without losing the exact difference</text>
+</svg>
